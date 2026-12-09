@@ -1,6 +1,6 @@
 import { useReducer } from "react";
 
-export const useToDoState = (initState) => {
+export const useTaskManagerState = (initState) => {
     const [state, dispatch] = useReducer(appReducer, initState);
 
     

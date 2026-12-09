@@ -1,4 +1,4 @@
-.toDo {
+.task-panel {
   display: flex;
   flex-direction: column;
   min-width: 0;
@@ -50,7 +50,7 @@
   grid-column: 2/4;
 }
 
-.toDo {
+.task-panel {
   max-width: 550px;
   min-width: 0;
   display: flex;
@@ -58,17 +58,17 @@
   margin: 0 auto;
 }
 
-.toDo__title {
+.task-panel__title {
   font-size: 2rem;
 }
 
-.todo-add-task {
+.task-panel__add-task {
   display: grid;
   grid-template-columns: 8fr 1fr;
   gap: var(--space-sm);
   /* height: 2rem; */
 }
 
-.todo-add-task input {
+.task-panel__add-task input {
 }
 

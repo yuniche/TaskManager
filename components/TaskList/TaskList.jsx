@@ -1,9 +1,9 @@
 import React from "react";
 import TaskSection from "../TaskSection/TaskSection";
-import "./ToDoList.css";
+import "./TaskList.css";
 import { taskSections } from "../../src/constants/systemItems";
 
-const ToDoList = (props) => {
+const TaskList = (props) => {
   const {
     tasks,
     toggleTask,
@@ -30,4 +30,4 @@ const ToDoList = (props) => {
   );
 };
 
-export default ToDoList;
+export default TaskList;

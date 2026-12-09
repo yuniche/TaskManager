@@ -1,6 +1,6 @@
 import { useReducer, useState } from "react";
 import Menu from "../components/Menu/Menu";
-import ToDo from "../components/ToDo/ToDo";
+import TaskPanel from "../components/TaskPanel/TaskPanel";
 import "./App.css";
 import TaskDetails from "../components/TaskDetails/TaskDetails";
 import { filterTasks } from "./utils/filterTasks";
@@ -98,7 +98,7 @@ const App = () => {
         filterTasks={filterTasks}
         actionsProject={{ addProject, updateProject, deleteProject }}
       />
-      <ToDo
+      <TaskPanel
         project={state.projects.find((project) => state.selectedMenuItem.id === project.id)}
         selectedTaskId={state.selectedTaskId}
         tasks={selectedTasks}

@@ -1,8 +1,8 @@
 import React from "react";
-import "./ToDoItem.css"
+import "./TaskItem.css"
 import { timeLeft } from "../../src/utils/timeLeft";
 
-const ToDoItem = (props) => {
+const TaskItem = (props) => {
   const { task, toggleTask, setSelectedTaskId, isActive, className = '', } = props;
 
   return (
@@ -23,4 +23,4 @@ const ToDoItem = (props) => {
   );
 };
 
-export default ToDoItem;
+export default TaskItem;

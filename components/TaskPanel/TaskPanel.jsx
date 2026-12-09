@@ -1,15 +1,15 @@
 import React, { useMemo, useState } from "react";
-import ToDoList from "../ToDoList/ToDoList";
+import TaskList from "../TaskList/TaskList";
 import Input from "../Input/Input";
 import Dropdown from "../Dropdown/Dropdown";
-import "./ToDo.css";
+import "./TaskPanel.css";
 import { GrSort, GrMoreVertical, GrAdd } from "react-icons/gr";
 import Button from "../Button/Button";
 import { sortOptions } from "../../src/constants/sortOptions";
 import { sortTasks } from "../../src/utils/sortTasks";
 import IconLabel from "../IconLabel/IconLabel";
 
-const ToDo = (props) => {
+const TaskPanel = (props) => {
   const {
     project,
     isProject,
@@ -65,7 +65,7 @@ const ToDo = (props) => {
 
   return (
     <section
-      className={`container toDo ${selectedTaskId ? "" : "full-width"}`}
+      className={`container task-panel ${selectedTaskId ? "" : "full-width"}`}
       onMouseEnter={(e) => e.currentTarget.classList.add("hovered")}
       onMouseLeave={(e) => e.currentTarget.classList.remove("hovered")}
     >
@@ -73,7 +73,7 @@ const ToDo = (props) => {
         <div className="project-header">
           <div className="project-header-info">
             <IconLabel
-              className="toDo__title"
+              className="task-panel__title"
               icon={taskGroup.icon}
               label={
                 isEditingTitle ? (
@@ -136,7 +136,7 @@ const ToDo = (props) => {
           />
         )}
       </div>
-      <form className="todo-add-task" onSubmit={formSubmit}>
+      <form className="task-panel__add-task" onSubmit={formSubmit}>
         <Input
           autoComplete="off"
           name="addTask"
@@ -149,7 +149,7 @@ const ToDo = (props) => {
         </Button>
       </form>
 
-      <ToDoList
+      <TaskList
         selectedTaskId={selectedTaskId}
         tasks={sortedTasks}
         toggleTask={toggleTask}
@@ -162,4 +162,4 @@ const ToDo = (props) => {
   );
 };
 
-export default ToDo;
+export default TaskPanel;
