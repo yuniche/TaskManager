@@ -1,0 +1,18 @@
+.menu {
+  background-color: var(--bg-panel);
+}
+
+.menu-items {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.menu-items-section:not(:last-child) {
+  border-bottom: 1px solid var(--text-secondary);
+  /* padding-bottom: calc(var(--space-xs) / 2); */
+}
+
+.search {
+  width: 100%;
+}

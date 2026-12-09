@@ -1,0 +1,23 @@
+export const createTask = ({
+  id = crypto.randomUUID(),
+  title = "",
+  description = "",
+  priority = 2,
+  completed = false,
+  projectId = null,
+  tags = [],
+  repeat = null,
+  dateCreation = new Date(),
+  deadline = new Date(new Date().setHours(23, 59, 59, 999)),
+} = {}) => ({
+  dateCreation: new Date(dateCreation),
+  id,
+  title,
+  priority,
+  completed,
+  projectId,
+  description,
+  tags: [...tags],
+  deadline: new Date(deadline),
+  repeat,
+});

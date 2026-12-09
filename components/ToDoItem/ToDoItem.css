@@ -1,0 +1,34 @@
+.task {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  border-bottom: 1px solid var(--border);
+  padding: var(--space-xs);
+}
+
+.task-checkbox {
+  accent-color: rgb(173, 96, 23);
+}
+
+.task label {
+  flex: 1;
+  min-width: 0;
+}
+.task__deadline {
+  color: grey;
+  margin-left: auto;
+}
+
+.task--active {
+  background-color: var(--bg-task-active);
+}
+
+.task:hover {
+  background-color: var(--bg-task-hover);
+}
+
+.task:hover,
+.task *:hover {
+  cursor: pointer;
+}

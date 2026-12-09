@@ -1,0 +1,18 @@
+.menu-row {
+  display: grid;
+  grid-template-columns: 8fr 2fr;
+  align-items: center;
+  gap: var(--space-sm);
+  width: 100%;
+}
+
+/* .label {
+  min-width: 0;          
+} */
+
+.menu-row-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}

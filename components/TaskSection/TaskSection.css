@@ -1,0 +1,11 @@
+.task-section {
+    min-width: 0;
+}
+
+.task-section-open {
+    color:var(--accent);
+}
+
+.section-title {
+    
+}

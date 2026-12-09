@@ -1,0 +1,29 @@
+.menu-item {
+  display: flex;
+  width: 100%;
+  padding: var(--space-xs) var(--space-sm);
+  /* align-items: center; */
+  overflow: hidden;
+  border-radius: 9999px;
+}
+
+.menu-item:hover {
+  background-color: var(--bg-menu-hover);
+}
+
+.menu-item.menu-item-active {
+  color: var(--accent);
+  background-color: var(--bg-menu-active);
+}
+
+.counter.menu-item-active {
+  background-color: var(--bg-panel);
+}
+
+.counter {
+  /* margin-left: auto; */
+  background-color: color-mix(in srgb, var(--bg-panel) 93%, black);
+  border-radius: 9999px;
+  width: 100%;
+  justify-self: center;
+}

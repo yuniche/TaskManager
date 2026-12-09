@@ -1,0 +1,25 @@
+.menu-section {
+    /* border-bottom: 1px solid black; */
+}
+.menu-section-label {
+    padding: var(--space-xs);
+}
+/* .section-title {
+    display: flex;
+    width: 100%;
+    padding: var(--space-xs);
+} */
+
+/* .sectionTitle button {
+    margin-left: auto;
+} */
+
+.item--add {
+    display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.projects-list {
+    padding-left: var(--space-sm);
+}

@@ -1,0 +1,11 @@
+.mainPage {
+    display: grid;
+    position: relative;
+    grid-template-columns: 2fr 6fr 3fr;
+    background-color: var(--bg-content);
+    align-items: start;
+    /* height: 100vh; */
+    color: var(--text-primary);
+    padding: var(--space-xs);
+    gap: var(--space-sm)
+}
