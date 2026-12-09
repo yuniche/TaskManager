@@ -2,7 +2,7 @@
 
 A desktop-style task manager built with React and Vite. It shows how to use reusable UI components, `useReducer`, object factories, filters, and custom projects.
 
-> **Development status:** TaskManager is still in development. Its state is being moved to `useReducer`. Saving data in the browser will be added again when this work is complete.
+> **Development status:** TaskManager is still in development. App state is managed with `useReducer` through the custom `useTaskManagerState` hook. Saving data in the browser is planned for a later update.
 
 TaskManager organizes tasks into useful views and custom projects. The interface has three main parts: navigation, a task list, and task details. This is also a learning project that keeps state logic, data work, object creation, and UI code separate.
 
@@ -32,12 +32,13 @@ TaskManager organizes tasks into useful views and custom projects. The interface
 The code is split into clear areas:
 
 - **Components** show navigation, task lists, controls, and task details.
+- **`useTaskManagerState`** connects components to state actions without passing `dispatch` into the UI.
 - **Reducer state** keeps task, project, and selection changes in one place.
 - **Factory functions** create tasks and projects with the same structure and default values.
 - **Utility functions** filter and sort tasks, and format deadlines. They do not depend on the UI.
 - **Constants** store views, input limits, calendar data, priorities, and sort options.
 
-The move to `useReducer` is still in progress. After it is complete, the app will save its new state in local storage.
+Task and project actions are created inside the custom hook. Components receive simple functions for adding, updating, deleting, selecting, and completing items.
 
 ## Getting Started
 
@@ -57,7 +58,6 @@ The move to `useReducer` is still in progress. After it is complete, the app wil
 
 ## Roadmap
 
-- Finish moving app state to `useReducer`
 - Save and check browser data with local storage
 - Add task search and tag filtering
 - Add repeating tasks

@@ -24,6 +24,15 @@ export const appReducer = (state, action) => {
             : task,
         ),
       };
+    case "TOGGLE_TASK":
+      return {
+        ...state,
+        tasks: state.tasks.map((task) =>
+          task.id === action.payload.id
+            ? { ...task, completed: !task.completed }
+            : task,
+        ),
+      };
     case "ADD_PROJECT":
       return {
         ...state,
@@ -38,7 +47,7 @@ export const appReducer = (state, action) => {
         ),
         tasks: state.tasks.map((task) =>
           task.projectId === action.payload.id
-            ? { ...task, projectid: null }
+            ? { ...task, projectId: null }
             : task,
         ),
         selectedMenuItem:
