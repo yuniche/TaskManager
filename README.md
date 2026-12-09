@@ -1,12 +1,75 @@
-# React + Vite
+# TaskManager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A desktop-style task manager built with React and Vite. It shows how to use reusable UI components, `useReducer`, object factories, filters, and custom projects.
 
-Currently, two official plugins are available:
+> **Development status:** TaskManager is still in development. Its state is being moved to `useReducer`. Saving data in the browser will be added again when this work is complete.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+TaskManager organizes tasks into useful views and custom projects. The interface has three main parts: navigation, a task list, and task details. This is also a learning project that keeps state logic, data work, object creation, and UI code separate.
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Create, edit, complete, and delete tasks
+- Organize tasks into custom projects
+- Edit task titles, descriptions, priorities, deadlines, and project assignments
+- Browse views for all, today's, important, and completed tasks
+- Sort tasks by creation date, title, priority, or deadline
+- Show completed and active tasks in sections that users can open or close
+- Create, rename, describe, and delete projects
+- Display task counters for views and projects
+- Give every task and project the same structure through factory functions
+
+## Tech Stack
+
+- **React 19** for the user interface
+- **Vite 7** for development and production builds
+- **JavaScript (ES modules)** for application logic
+- **CSS** for the layout and component styling
+- **React Icons** for interface icons
+- **ESLint** for code checks
+
+## Architecture
+
+The code is split into clear areas:
+
+- **Components** show navigation, task lists, controls, and task details.
+- **Reducer state** keeps task, project, and selection changes in one place.
+- **Factory functions** create tasks and projects with the same structure and default values.
+- **Utility functions** filter and sort tasks, and format deadlines. They do not depend on the UI.
+- **Constants** store views, input limits, calendar data, priorities, and sort options.
+
+The move to `useReducer` is still in progress. After it is complete, the app will save its new state in local storage.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 20.19+ or 22.12+
+- npm
+
+## Available Scripts
+
+| Command           | Description                                                   |
+| ----------------- | ------------------------------------------------------------- |
+| `npm run dev`     | Start the Vite development server with automatic page updates |
+| `npm run build`   | Create a production build                                     |
+| `npm run preview` | Preview the production build locally                          |
+| `npm run lint`    | Run ESLint across the project                                 |
+
+## Roadmap
+
+- Finish moving app state to `useReducer`
+- Save and check browser data with local storage
+- Add task search and tag filtering
+- Add repeating tasks
+- Improve date support for leap years
+- Add automatic tests for reducers, factories, filters, and user actions
+- Improve keyboard controls and make the app easier to use for everyone
+- Add a responsive mobile layout
+
+## What I Learned
+
+- Splitting a React interface into reusable components
+- Updating state without changing old objects
+- Creating tasks and projects with factory functions
+- Keeping data work separate from UI code
+- Improving an existing application step by step
